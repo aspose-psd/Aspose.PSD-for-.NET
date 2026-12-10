@@ -710,6 +710,8 @@ namespace Aspose.PSD.Examples.Runner
             CreatingbySettingPath.Run();
             UsingDocumentConversionProgressHandler.Run();
             EditMetadataInReadonlyMode.Run();
+            CancelTokenSupport.Run_LoadExample();
+            CancelTokenSupport.Run_SaveExample();
         }
         
         /// <summary>
